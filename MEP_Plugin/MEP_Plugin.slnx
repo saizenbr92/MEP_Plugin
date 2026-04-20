@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MEP_Plugin/MEP_Plugin.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Calculations.Tests/Calculations.Tests.csproj" />
+  </Folder>
+</Solution>
