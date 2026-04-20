@@ -38,3 +38,7 @@ namespace Autodesk.Revit.DB
         public double Elevation { get; set; }
     }
 }
+namespace Autodesk.Revit.DB
+{
+    public class ElementSet {}
+}
