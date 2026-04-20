@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="MEP-BR PRO Addin" Language="1033" Version="1.0.0.0" Manufacturer="CR Duarte Engenharia" UpgradeCode="A1B2C3D4-E5F6-4A7B-8C9D-E0F1A2B3C4D5">
+    <Package InstallerVersion="200" Compressed="yes" InstallScope="perMachine" />
+
+    <MajorUpgrade DowngradeErrorMessage="A newer version of MEP-BR PRO is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Feature Id="ProductFeature" Title="MEP-BR PRO Addin" Level="1">
+      <ComponentGroupRef Id="ProductComponents" />
+    </Feature>
+  </Product>
+
+  <Fragment>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="CommonAppDataFolder">
+        <Directory Id="AutodeskFolder" Name="Autodesk">
+          <Directory Id="RevitFolder" Name="Revit">
+            <Directory Id="AddinsFolder" Name="Addins">
+              <Directory Id="Version2026Folder" Name="2026">
+                <Directory Id="INSTALLFOLDER_2026" Name="MEP-BR-PRO" />
+              </Directory>
+              <Directory Id="Version2027Folder" Name="2027">
+                <Directory Id="INSTALLFOLDER_2027" Name="MEP-BR-PRO" />
+              </Directory>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+  </Fragment>
+
+  <Fragment>
+    <ComponentGroup Id="ProductComponents">
+      <!-- 2026 Addin manifest -->
+      <Component Id="AddinManifest2026" Directory="Version2026Folder" Guid="D2C3B4A5-F6E7-4B5C-9A8B-C7D6E5F4A3B2">
+        <File Id="Manifest2026" Source="..\src\MEP_Plugin\MEP_Plugin.addin" KeyPath="yes" />
+      </Component>
+      <!-- 2026 DLLs -->
+      <Component Id="PluginDll2026" Directory="INSTALLFOLDER_2026" Guid="E3D4C5B6-07F8-5C6D-AB9C-D8E7F6A5B4C3">
+        <File Id="Dll2026" Source="..\src\MEP_Plugin\bin\Debug\net8.0\MEP_Plugin.dll" KeyPath="yes" />
+      </Component>
+
+      <!-- 2027 Addin manifest -->
+      <Component Id="AddinManifest2027" Directory="Version2027Folder" Guid="F4E5D6C7-1809-6D7E-BCAE-E9F807B6C5D4">
+        <File Id="Manifest2027" Source="..\src\MEP_Plugin\MEP_Plugin.addin" KeyPath="yes" />
+      </Component>
+      <!-- 2027 DLLs -->
+      <Component Id="PluginDll2027" Directory="INSTALLFOLDER_2027" Guid="05F6E7D8-291A-7E8F-CDBF-0A1918C7D6E5">
+        <File Id="Dll2027" Source="..\src\MEP_Plugin\bin\Debug\net8.0\MEP_Plugin.dll" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>
