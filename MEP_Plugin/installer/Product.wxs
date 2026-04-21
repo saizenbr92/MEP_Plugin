@@ -38,7 +38,7 @@
       </Component>
       <!-- 2026 DLLs -->
       <Component Id="PluginDll2026" Directory="INSTALLFOLDER_2026" Guid="E3D4C5B6-07F8-5C6D-AB9C-D8E7F6A5B4C3">
-        <File Id="Dll2026" Source="..\src\MEP_Plugin\bin\Debug\net8.0\MEP_Plugin.dll" KeyPath="yes" />
+        <File Id="Dll2026" Source="..\src\MEP_Plugin\bin\Debug\net8.0-windows\MEP_Plugin.dll" KeyPath="yes" />
       </Component>
 
       <!-- 2027 Addin manifest -->
@@ -47,7 +47,7 @@
       </Component>
       <!-- 2027 DLLs -->
       <Component Id="PluginDll2027" Directory="INSTALLFOLDER_2027" Guid="05F6E7D8-291A-7E8F-CDBF-0A1918C7D6E5">
-        <File Id="Dll2027" Source="..\src\MEP_Plugin\bin\Debug\net8.0\MEP_Plugin.dll" KeyPath="yes" />
+        <File Id="Dll2027" Source="..\src\MEP_Plugin\bin\Debug\net8.0-windows\MEP_Plugin.dll" KeyPath="yes" />
       </Component>
     </ComponentGroup>
   </Fragment>
