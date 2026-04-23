@@ -40,6 +40,10 @@ namespace MEP_Plugin
             // Perda de Carga maps to HydroSizingWindow for now
             panelAnalysis.AddItem(new PushButtonData("HeadLoss", "Perda de Carga", "MEP_Plugin.dll", "MEP_Plugin.Commands.HydroSizingCmd"));
 
+            // Gestão de Pedidos / Orçamento
+            RibbonPanel panelOrcamento = application.CreateRibbonPanel(tabName, "Orçamento");
+            panelOrcamento.AddItem(new PushButtonData("SuppressBalance", "Supressão de Saldo", "MEP_Plugin.dll", "MEP_Plugin.Commands.SuppressOrderBalanceCmd"));
+
             // Relatórios
             RibbonPanel panelReports = application.CreateRibbonPanel(tabName, "Relatórios");
             panelReports.AddItem(new PushButtonData("BOM", "Quantitativo (BOM)", "MEP_Plugin.dll", "MEP_Plugin.Commands.BOMCmd"));
